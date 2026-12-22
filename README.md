@@ -33,6 +33,8 @@ Personal portfolio focused on backend engineering, production-style projects, an
 
 ## Featured Work
 
+- [PulseWatch v1.0.0](https://github.com/MiroCoder/pulsewatch) — FastAPI / asyncio / PostgreSQL / JWT / pytest / CI
+- [SignalDesk API](https://github.com/MiroCoder/signal-desk-api) — FastAPI / SQLAlchemy / PostgreSQL / Alembic / JWT / pytest
 - [Habit Tracker API](https://github.com/MiroCoder/habit-tracker-api) — Java 21 / Spring Boot / PostgreSQL / Docker / CI / OpenAPI
 - [Warsaw Salon Explorer](https://github.com/MiroCoder/warsaw-salon-explorer) — Java / Spring Boot / React / PostgreSQL / Spring Security
 - [Medical Clinic Management System](https://github.com/MiroCoder/django-medical-clinic) — Python / Django

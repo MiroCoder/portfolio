@@ -6,7 +6,7 @@ const skills = [
   {
     title: "Python Backend",
     items:
-      "Python, Django, Django REST Framework, FastAPI basics, ORM, authentication, validation, REST APIs, business logic",
+      "Python, Django, Django REST Framework, FastAPI, SQLAlchemy 2, Alembic, asyncio, HTTPX, JWT authentication, validation, REST APIs",
   },
   {
     title: "Java Backend",
@@ -21,7 +21,7 @@ const skills = [
   {
     title: "Testing & Delivery",
     items:
-      "JUnit 5, Mockito, unit testing basics in Python, Git/GitHub, Docker, Docker Compose, GitHub Actions CI/CD awareness",
+      "JUnit 5, Mockito, pytest, HTTPX test clients, Git/GitHub, Docker, Docker Compose, GitHub Actions CI",
   },
   {
     title: "Applied AI",

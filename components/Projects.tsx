@@ -4,6 +4,29 @@ import { motion } from "framer-motion";
 
 const projects = [
   {
+    title: "PulseWatch — v1.0.0",
+    description: "Asynchronous uptime monitoring and incident management platform with JWT-protected dashboards.",
+    details: [
+      { label: "Backend", value: "FastAPI, asyncio, HTTPX, scheduled health checks and incident tracking" },
+      { label: "Data & security", value: "PostgreSQL, SQLAlchemy, Alembic, JWT and ownership isolation; SQL window functions" },
+      { label: "Verification", value: "20 automated tests, PostgreSQL migration and live API checks in GitHub Actions" },
+    ],
+    tags: ["Python", "FastAPI", "asyncio", "PostgreSQL", "SQLAlchemy", "JWT", "pytest", "CI"],
+    url: "https://github.com/MiroCoder/pulsewatch",
+    image: "https://raw.githubusercontent.com/MiroCoder/pulsewatch/main/docs/screenshots/dashboard.png",
+  },
+  {
+    title: "SignalDesk API",
+    description: "Authenticated project and ticket management API with explicit business rules and ownership isolation.",
+    details: [
+      { label: "Backend", value: "FastAPI REST endpoints, JWT authentication, Argon2 hashing, project and ticket operations" },
+      { label: "Architecture", value: "Routers, ticket service and repository; SQLAlchemy 2, PostgreSQL and Alembic" },
+      { label: "Quality", value: "Status-transition validation, priority filters, pagination and pytest coverage" },
+    ],
+    tags: ["Python", "FastAPI", "PostgreSQL", "SQLAlchemy", "Alembic", "JWT", "pytest"],
+    url: "https://github.com/MiroCoder/signal-desk-api",
+  },
+  {
     title: "Habit Tracker API",
     description:
       "Production-style habit tracking application with REST APIs, PostgreSQL persistence, automated tests, Docker, CI, and OpenAPI documentation.",
@@ -71,7 +94,7 @@ export default function Projects() {
             relational data modeling, testing, deployment tooling, and frontend integration.
           </p>
           <div className="theme-badge mt-4">
-            Java / Spring Boot · Python / Django · PostgreSQL · Docker · React
+            Python / FastAPI / Django · Java / Spring Boot · PostgreSQL · Docker · React
           </div>
           <div className="mt-12 grid md:grid-cols-2 gap-8">
             {projects.map((project, index) => (
@@ -89,6 +112,10 @@ export default function Projects() {
                 <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition bg-gradient-to-br from-purple-500/10 to-blue-500/10" />
                 <h3 className="text-xl font-semibold theme-heading">{project.title}</h3>
                 <p className="text-sm theme-text-muted mt-2">{project.description}</p>
+                {project.image && (
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img src={project.image} alt="PulseWatch monitoring dashboard" loading="lazy" className="mt-4 w-full rounded-lg border border-current/10" />
+                )}
                 <div className="mt-4 text-sm theme-text-soft space-y-2">
                   {project.details.map((detail) => (
                     <p key={detail.label}>
